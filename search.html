@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Brainos Mega Search Page</title>
+<!-- Ubuntu Font -->
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@700&display=swap" rel="stylesheet">
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #433C58, #69369E, #226096);
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+    min-height: 100vh;
+}
+
+h1 {
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 2.8em;
+    margin-bottom: 40px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+}
+
+.search-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.search-box {
+    background: #565656; /* gunmetal grey */
+    padding: 14px;
+    border-radius: 12px;
+    flex: 1 1 300px;
+    max-width: 400px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.4);
+    transition: transform 0.2s;
+}
+
+.search-box:hover {
+    transform: translateY(-3px);
+}
+
+.search-box form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.search-box input[type="text"] {
+    width: 90%;
+    padding: 12px;
+    font-size: 16px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+.search-box button {
+    padding: 10px 18px;
+    font-size: 15px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    background: #676767; /* lighter grey */
+    color: #fff;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.search-box button:hover {
+    background: #7a7a7a;
+}
+
+.top3 {
+    flex: 1 1 100%;
+    max-width: 600px;
+}
+</style>
+</head>
+<body>
+
+<h1>Brainos Mega Search Page</h1>
+
+<div class="search-grid">
+
+<!-- Top 3 -->
+<div class="search-box top3">
+<form action="https://duckduckgo.com/" method="GET" target="_blank">
+<input type="text" name="q" placeholder="Search DuckDuckGo">
+<button type="submit">DuckDuckGo</button>
+</form>
+</div>
+
+<div class="search-box top3">
+<form action="https://www.google.com/search" method="GET" target="_blank">
+<input type="text" name="q" placeholder="Search Google">
+<button type="submit">Google</button>
+</form>
+</div>
+
+<div class="search-box top3">
+<form action="https://www.perplexity.ai/search" method="GET" target="_blank">
+<input type="text" name="q" placeholder="Search Perplexity.ai">
+<button type="submit">Perplexity.ai</button>
+</form>
+</div>
+
+<!-- Other engines -->
+<div class="search-box">
+<form action="https://www.bing.com/search" method="GET" target="_blank">
+<input type="text" name="q" placeholder="Search Microsoft Bing">
+<button type="submit">Microsoft Bing</button>
+</form>
+</div>
+
+<div class="search-box">
+<form action="https://search.yahoo.com/search" method="GET" target="_blank">
+<input type="text" name="p" placeholder="Search Yahoo!">
+<button type="submit">Yahoo!</button>
+</form>
+</div>
+
+<div class="search-box">
+<form action="https://yandex.com/search/" method="GET" target="_blank">
+<input type="text" name="text" placeholder="Search Yandex">
+<button type="submit">Yandex</button>
+</form>
+</div>
+
+<div class="search-box">
+<form action="https://www.baidu.com/s" method="GET" target="_blank">
+<input type="text" name="wd" placeholder="Search Baidu">
+<button type="submit">Baidu</button>
+</form>
+</div>
+
+<div class="search-box">
+<form action="https://www.ecosia.org/search" method="GET" target="_blank">
+<input type="text" name="q" placeholder="Search Ecosia">
+<button type="submit">Ecosia</button>
+</form>
+</div>
+
+<div class="search-box">
+<form action="https://search.aol.com/aol/search" method="GET" target="_blank">
+<input type="text" name="q" placeholder="Search AOL">
+<button type="submit">AOL</button>
+</form>
+</div>
+
+<div class="search-box">
+<form action="https://archive.org/search.php" method="GET" target="_blank">
+<input type="text" name="query" placeholder="Search Internet Archive">
+<button type="submit">Internet Archive</button>
+</form>
+</div>
+
+<div class="search-box">
+<form action="https://swisscows.com/web" method="GET" target="_blank">
+<input type="text" name="query" placeholder="Search Swisscows">
+<button type="submit">Swisscows</button>
+</form>
+</div>
+
+<div class="search-box">
+<form action="https://www.sogou.com/web" method="GET" target="_blank">
+<input type="text" name="query" placeholder="Search Sogou">
+<button type="submit">Sogou</button>
+</form>
+</div>
+
+<div class="search-box">
+<form action="https://www.so.com/s" method="GET" target="_blank">
+<input type="text" name="q" placeholder="Search Haosou">
+<button type="submit">Haosou</button>
+</form>
+</div>
+
+<div class="search-box">
+<form action="https://m.sm.cn/s" method="GET" target="_blank">
+<input type="text" name="q" placeholder="Search Shenma">
+<button type="submit">Shenma</button>
+</form>
+</div>
+
+<div class="search-box">
+<form action="https://www.startpage.com/sp/search" method="GET" target="_blank">
+<input type="text" name="query" placeholder="Search Startpage">
+<button type="submit">Startpage</button>
+</form>
+</div>
+
+<div class="search-box">
+<form action="https://yippy.com/search" method="GET" target="_blank">
+<input type="text" name="query" placeholder="Search Yippy">
+<button type="submit">Yippy</button>
+</form>
+</div>
+
+<div class="search-box">
+<form action="https://www.dogpile.com/serp?qc=wb&q=" method="GET" target="_blank">
+<input type="text" name="q" placeholder="Search Dogpile">
+<button type="submit">Dogpile</button>
+</form>
+</div>
+
+<div class="search-box">
+<form action="https://www.wolframalpha.com/input/" method="GET" target="_blank">
+<input type="text" name="i" placeholder="Search WolframAlpha">
+<button type="submit">WolframAlpha</button>
+</form>
+</div>
+
+<div class="search-box">
+<form action="https://www.mojeek.com/search" method="GET" target="_blank">
+<input type="text" name="q" placeholder="Search Mojeek">
+<button type="submit">Mojeek</button>
+</form>
+</div>
+
+<div class="search-box">
+<form action="https://www.naver.com/search" method="GET" target="_blank">
+<input type="text" name="query" placeholder="Search Naver">
+<button type="submit">Naver</button>
+</form>
+</div>
+
+<div class="search-box">
+<form action="https://www.you.com/search" method="GET" target="_blank">
+<input type="text" name="q" placeholder="Search You.com">
+<button type="submit">You.com</button>
+</form>
+</div>
+
+<div class="search-box">
+<form action="https://www.yep.com/search" method="GET" target="_blank">
+<input type="text" name="q" placeholder="Search Yep.com">
+<button type="submit">Yep.com</button>
+</form>
+</div>
+
+<div class="search-box">
+<form action="https://search.brave.com/search" method="GET" target="_blank">
+<input type="text" name="q" placeholder="Search Brave">
+<button type="submit">Brave</button>
+</form>
+</div>
+
+<div class="search-box">
+<form action="https://www.qwant.com/?q=" method="GET" target="_blank">
+<input type="text" name="q" placeholder="Search Qwant">
+<button type="submit">Qwant</button>
+</form>
+</div>
+
+<div class="search-box">
+<form action="https://www.ask.com/web" method="GET" target="_blank">
+<input type="text" name="q" placeholder="Search Ask.com">
+<button type="submit">Ask.com</button>
+</form>
+</div>
+
+<div class="search-box">
+<form action="https://www.openverse.engineering/search" method="GET" target="_blank">
+<input type="text" name="q" placeholder="Search Openverse">
+<button type="submit">Openverse</button>
+</form>
+</div>
+
+</div>
+</body>
+</html>
